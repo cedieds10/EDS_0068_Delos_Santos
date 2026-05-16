@@ -1,0 +1,15 @@
+Model,Context Window,Creator,Intelligence Index,Price (Blended USD/1M Tokens),Speed(median token/s),Latency (First Answer Chunk /s)
+GPT-5.2 (xhigh),400k,OpenAI,51,$4.81 ,100,44.29
+GPT-5.1 (high),400k,OpenAI,47,$3.44 ,127,26.5
+GPT-5.2 (medium),400k,OpenAI,45,$4.81 ,0,0.0
+GPT-5.1 Codex (high),400k,OpenAI,42,$3.44 ,190,17.8
+o3,200k,OpenAI,"41
+E",$3.50 ,264,12.44
+GPT-5 mini (high),400k,OpenAI,41,$0.69 ,72,113.01
+GPT-5.1 Codex mini (high),400k,OpenAI,38,$0.69 ,174,8.53
+GPT-5.2,400k,OpenAI,33,$4.81 ,74,0.53
+gpt-oss-120B (high),131k,OpenAI,33,$0.26 ,366,0.41
+GPT-5 nano (high),400k,OpenAI,27,$0.14 ,119,111.22
+gpt-oss-20B (high),131k,OpenAI,25,$0.10 ,254,0.47
+gpt-oss-120B (low),131k,OpenAI,24,$0.26 ,307,0.46
+gpt-oss-20B (low),131k,OpenAI,21,$0.10 ,252,0.55
